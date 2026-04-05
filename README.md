@@ -1,4 +1,4 @@
-# yelp-maps-project
+# Yelp Maps
 Built a restaurant recommendation model in Python that groups restaurants by location and predicts ratings based on user preferences.
 
 ## Features
